@@ -17,6 +17,13 @@ Use a skill central da área e acrescente somente as especializadas necessárias
 | Interface/HUD/UI | skills/ui-ux/interface-design/SKILL.md; skills/ui-ux/design-systems/SKILL.md |
 | Pipeline para engine/jogo | workflows/blender-to-game-engine.md; skills/quality/asset-review/SKILL.md |
 | Brief até asset final | workflows/brief-to-asset.md e skills específicas |
+| Concept art/geração de imagem e workflows IA | integrations/external-tools/comfyui.md |
+| Texto/imagem para modelo 3D e texturização IA | integrations/external-tools/meshy.md |
+| Pixel art, sprites, ícones e tilesets | integrations/external-tools/pixel-studio.md |
+| Efeitos de UI para projeto Unity | integrations/external-tools/uieffect.md |
+| Pesquisa de ferramentas CG/VFX | integrations/external-tools/awesome-cg-vfx-pipeline.md |
+
+Para tarefas que envolvam ferramentas externas, consulte também [o índice de integrações](../external-tools/README.md).
 
 ## URLs raw
 Prefixo: https://raw.githubusercontent.com/cauanexel633-arch/Skills-Modelagem/main/
