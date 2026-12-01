@@ -2,7 +2,7 @@
 
 > Base de conhecimento aberta e modular para skills, tutoriais, referências e pipelines de criação 3D, arte 2D e interfaces — para artistas, desenvolvedores e agentes de IA.
 
-[Português](README.md) · [Contributing](CONTRIBUTING.md) · [Catálogo de skills](CATALOG.md) · [Fontes](REFERENCES.md) · [Integração Bender-3D](integrations/bender-3d/README.md)
+[Português](README.md) · [Contributing](CONTRIBUTING.md) · [Catálogo de skills](CATALOG.md) · [Fontes](REFERENCES.md) · [Integração Bender-3D](integrations/bender-3d/README.md) · [Ferramentas externas](integrations/external-tools/README.md)
 
 ## Objetivo
 
@@ -20,7 +20,8 @@ Organizar conhecimento acionável, verificável e reutilizável. Cada skill deve
 
 1. Leia [AGENTS.md](AGENTS.md) para instruções de uso por agentes.
 2. Consulte [CATALOG.md](CATALOG.md) para localizar uma skill.
-3. Para usar com o plugin Bender-3D, siga [o guia de integração](integrations/bender-3d/README.md) e o [protocolo do agente](integrations/bender-3d/AGENT_PROTOCOL.md).
+3. Para usar com o plugin Bender-3D, siga [o guia de integração](integrations/bender-3d/README.md) e o fluxo de ferramentas individuais.
+4. Para pipelines generativos, assets 3D, pixel art, UI Unity e descoberta de ferramentas CG/VFX, consulte [Integrações externas](integrations/external-tools/README.md).
 4. Use [templates/SKILL_TEMPLATE.md](templates/SKILL_TEMPLATE.md) ao criar uma habilidade.
 5. Confira [REFERENCES.md](REFERENCES.md) e os links oficiais antes de executar tarefas dependentes de versão.
 6. Siga [CONTRIBUTING.md](CONTRIBUTING.md) para contribuir.
