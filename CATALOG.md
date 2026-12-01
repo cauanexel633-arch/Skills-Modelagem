@@ -18,6 +18,14 @@ Status: **starter collection**. As skills abaixo são guias originais iniciais; 
 - [Roteamento por tarefa](integrations/bender-3d/SKILL_ROUTING.md)
 - [Índice JSON de skills](integrations/bender-3d/skill-index.json)
 
+## Integrações externas
+- [Visão geral e roteamento](integrations/external-tools/README.md)
+- [ComfyUI](integrations/external-tools/comfyui.md) — workflows generativos por nós.
+- [Meshy](integrations/external-tools/meshy.md) — geração e preparação de modelos 3D.
+- [Pixel Studio](integrations/external-tools/pixel-studio.md) — pixel art, sprites, tiles e UI 2D.
+- [UIEffect](integrations/external-tools/uieffect.md) — efeitos visuais para Unity UI.
+- [Awesome CG/VFX Pipeline](integrations/external-tools/awesome-cg-vfx-pipeline.md) — catálogo de ferramentas e bibliotecas.
+
 ## Próximas skills prioritárias
 - Blender: hard-surface, retopologia, rigging, animação, Geometry Nodes, iluminação/render, otimização e exportação.
 - 2D: concept art, arte vetorial, pintura de textura, storyboard, quadrinhos e animação quadro a quadro.
