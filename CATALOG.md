@@ -12,6 +12,12 @@ Status: **starter collection**. As skills abaixo são guias originais iniciais; 
 | UI/UX | Design de interface | [SKILL.md](skills/ui-ux/interface-design/SKILL.md) | Fluxos, wireframes, componentes e acessibilidade |
 | QA | Revisão de assets | [SKILL.md](skills/quality/asset-review/SKILL.md) | Checklist de entrega 2D/3D/UI |
 
+## Integração com Bender-3D
+- [Guia de integração](integrations/bender-3d/README.md)
+- [Protocolo do agente](integrations/bender-3d/AGENT_PROTOCOL.md)
+- [Roteamento por tarefa](integrations/bender-3d/SKILL_ROUTING.md)
+- [Índice JSON de skills](integrations/bender-3d/skill-index.json)
+
 ## Próximas skills prioritárias
 - Blender: hard-surface, retopologia, rigging, animação, Geometry Nodes, iluminação/render, otimização e exportação.
 - 2D: concept art, arte vetorial, pintura de textura, storyboard, quadrinhos e animação quadro a quadro.
