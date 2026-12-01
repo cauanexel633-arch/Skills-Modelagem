@@ -13,10 +13,11 @@ Este repositório é uma biblioteca de conhecimento, não uma autorização auto
 8. Informe limitações, pendências, arquivos gerados e como reproduzir.
 
 ## Roteamento
-- 3D/Blender: `skills/3d/blender-core/SKILL.md`, depois skill específica.
-- Arte 2D: `skills/2d/digital-illustration/SKILL.md`.
-- UI/UX: `skills/ui-ux/interface-design/SKILL.md`.
-- Integração para jogos: `workflows/blender-to-game-engine.md`.
+- 3D/Blender: skills/3d/blender-core/SKILL.md, depois skill específica.
+- Arte 2D: skills/2d/digital-illustration/SKILL.md.
+- UI/UX: skills/ui-ux/interface-design/SKILL.md.
+- Integração para jogos: workflows/blender-to-game-engine.md.
+- Bender-3D MCP: siga integrations/bender-3d/AGENT_PROTOCOL.md e consulte integrations/bender-3d/skill-index.json.
 - Tarefa multidisciplinar: decomponha em entregáveis e encadeie skills.
 
 ## Regras
