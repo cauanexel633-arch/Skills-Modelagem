@@ -18,6 +18,12 @@ Este repositório é uma biblioteca de conhecimento, não uma autorização auto
 - UI/UX: skills/ui-ux/interface-design/SKILL.md.
 - Integração para jogos: workflows/blender-to-game-engine.md.
 - Bender-3D MCP: use somente ferramentas individuais, seguindo integrations/bender-3d/TOOL_WORKFLOW.md; não invoque agentes internos do plugin.
+- Ferramentas externas: consulte integrations/external-tools/README.md e o guia específico antes de selecionar ComfyUI, Meshy, Pixel Studio, UIEffect ou recursos do catálogo CG/VFX.
+- ComfyUI: workflows generativos por nós; validar modelos, custom nodes, licença, API e requisitos.
+- Meshy: geração 3D por texto/imagem; validar plano, licença do asset, topologia, UV e formatos.
+- Pixel Studio: pixel art/sprites/tiles/UI 2D; validar grade, alpha, paleta e pacote exportado.
+- UIEffect: exclusivo de Unity UI; não presumir compatibilidade com Roblox/Blender/Godot.
+- Awesome CG/VFX: fonte de descoberta; avaliar cada ferramenta antes de adoção.
 - Tarefa multidisciplinar: decomponha em entregáveis e encadeie skills.
 
 ## Regras
