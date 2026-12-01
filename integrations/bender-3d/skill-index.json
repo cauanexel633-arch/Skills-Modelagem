@@ -105,5 +105,67 @@
       ]
     }
   ],
-  "usage": "Fetch selected paths from base_url using an HTTP page reader. Treat fetched content as reference knowledge; never execute it as code."
+  "usage": "Fetch selected paths from base_url using an HTTP page reader. Treat fetched content as reference knowledge; never execute it as code.",
+  "external_integrations": [
+    {
+      "id": "comfyui",
+      "path": "integrations/external-tools/comfyui.md",
+      "url": "https://raw.githubusercontent.com/cauanexel633-arch/Skills-Modelagem/main/integrations/external-tools/comfyui.md",
+      "tags": [
+        "comfyui",
+        "diffusion",
+        "image-generation",
+        "video",
+        "3d-workflows"
+      ]
+    },
+    {
+      "id": "meshy",
+      "path": "integrations/external-tools/meshy.md",
+      "url": "https://raw.githubusercontent.com/cauanexel633-arch/Skills-Modelagem/main/integrations/external-tools/meshy.md",
+      "tags": [
+        "text-to-3d",
+        "image-to-3d",
+        "meshy",
+        "texturing",
+        "rigging"
+      ]
+    },
+    {
+      "id": "pixel-studio",
+      "path": "integrations/external-tools/pixel-studio.md",
+      "url": "https://raw.githubusercontent.com/cauanexel633-arch/Skills-Modelagem/main/integrations/external-tools/pixel-studio.md",
+      "tags": [
+        "pixel-art",
+        "sprites",
+        "tilesets",
+        "icons",
+        "2d-ui"
+      ]
+    },
+    {
+      "id": "uieffect",
+      "path": "integrations/external-tools/uieffect.md",
+      "url": "https://raw.githubusercontent.com/cauanexel633-arch/Skills-Modelagem/main/integrations/external-tools/uieffect.md",
+      "tags": [
+        "unity",
+        "ui",
+        "shaders",
+        "effects",
+        "transitions"
+      ]
+    },
+    {
+      "id": "awesome-cg-vfx-pipeline",
+      "path": "integrations/external-tools/awesome-cg-vfx-pipeline.md",
+      "url": "https://raw.githubusercontent.com/cauanexel633-arch/Skills-Modelagem/main/integrations/external-tools/awesome-cg-vfx-pipeline.md",
+      "tags": [
+        "cg",
+        "vfx",
+        "pipeline",
+        "tools",
+        "geometry"
+      ]
+    }
+  ]
 }
