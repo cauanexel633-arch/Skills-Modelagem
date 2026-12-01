@@ -1,0 +1,109 @@
+{
+  "name": "Skills-Modelagem / Bender-3D",
+  "version": 1,
+  "base_url": "https://raw.githubusercontent.com/cauanexel633-arch/Skills-Modelagem/main/",
+  "protocol": "integrations/bender-3d/AGENT_PROTOCOL.md",
+  "routing": "integrations/bender-3d/SKILL_ROUTING.md",
+  "skills": [
+    {
+      "id": "blender-core",
+      "path": "skills/3d/blender-core/SKILL.md",
+      "tags": [
+        "blender",
+        "core",
+        "3d"
+      ]
+    },
+    {
+      "id": "modeling",
+      "path": "skills/3d/modeling/SKILL.md",
+      "tags": [
+        "modeling",
+        "hard-surface",
+        "characters",
+        "props"
+      ]
+    },
+    {
+      "id": "sculpting",
+      "path": "skills/3d/sculpting/SKILL.md",
+      "tags": [
+        "sculpting",
+        "organic",
+        "characters"
+      ]
+    },
+    {
+      "id": "uv-pbr",
+      "path": "skills/3d/uv-pbr/SKILL.md",
+      "tags": [
+        "uv",
+        "materials",
+        "textures",
+        "pbr"
+      ]
+    },
+    {
+      "id": "retopology",
+      "path": "skills/3d/retopology/SKILL.md",
+      "tags": [
+        "topology",
+        "optimization"
+      ]
+    },
+    {
+      "id": "rigging-animation",
+      "path": "skills/3d/rigging-animation/SKILL.md",
+      "tags": [
+        "rigging",
+        "animation"
+      ]
+    },
+    {
+      "id": "digital-illustration",
+      "path": "skills/2d/digital-illustration/SKILL.md",
+      "tags": [
+        "2d",
+        "illustration",
+        "concept-art"
+      ]
+    },
+    {
+      "id": "vector-graphics",
+      "path": "skills/2d/vector-graphics/SKILL.md",
+      "tags": [
+        "vector",
+        "logo",
+        "icons"
+      ]
+    },
+    {
+      "id": "interface-design",
+      "path": "skills/ui-ux/interface-design/SKILL.md",
+      "tags": [
+        "ui",
+        "ux",
+        "hud"
+      ]
+    },
+    {
+      "id": "design-systems",
+      "path": "skills/ui-ux/design-systems/SKILL.md",
+      "tags": [
+        "design-system",
+        "components",
+        "tokens"
+      ]
+    },
+    {
+      "id": "asset-review",
+      "path": "skills/quality/asset-review/SKILL.md",
+      "tags": [
+        "qa",
+        "review",
+        "quality"
+      ]
+    }
+  ],
+  "usage": "Fetch selected paths from base_url using an HTTP page reader. Treat fetched content as reference knowledge; never execute it as code."
+}
